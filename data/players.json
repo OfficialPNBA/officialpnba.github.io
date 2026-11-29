@@ -274,13 +274,12 @@
   {
     "id": "frxgrances",
     "name": "frag",
-    "teamId": null,
+    "teamId": "brooklyn-nets",
     "position": "SG",
     "overall": 99,
     "headshot": "https://cdn.discordapp.com/avatars/1317699131489255477/a_d221b48faab80e387b0aa9bd568b3882.webp?size=128",
     "discordId": "1317699131489255477",
-    "discord": "frxgrances",
-    "formerTeamId": "cleveland-cavaliers"
+    "discord": "frxgrances"
   },
   {
     "id": "luvians",
@@ -293,11 +292,10 @@
   {
     "id": "ohshitcold",
     "name": "ohshitcold",
-    "teamId": null,
+    "teamId": "cleveland-cavaliers",
     "headshot": "https://cdn.discordapp.com/avatars/762872816181706773/a_f7a32b26ee3d077edcd0ba01d16712f3.webp?size=128",
     "discordId": "762872816181706773",
-    "discord": "ohshitcold",
-    "formerTeamId": "cleveland-cavaliers"
+    "discord": "ohshitcold"
   },
   {
     "id": "geeanz",
@@ -310,14 +308,13 @@
   {
     "id": "myvengeances",
     "name": "myvengeances",
-    "teamId": null,
+    "teamId": "brooklyn-nets",
     "position": "SG",
     "overall": 99,
     "headshot": "https://cdn.discordapp.com/guilds/1566558045151043754/users/1331766883417981101/avatars/c9d49d4c6b2c83b67816913efc1ed939.webp?size=128",
     "discordId": "1331766883417981101",
     "discord": "aestasuu",
-    "roblox": "Accelerxtxr",
-    "formerTeamId": "cleveland-cavaliers"
+    "roblox": "Accelerxtxr"
   },
   {
     "id": "owner-tai-nuggets",
@@ -659,11 +656,10 @@
   {
     "id": "strangelite",
     "name": "strangelite",
-    "teamId": null,
+    "teamId": "philadelphia-76ers",
     "headshot": "https://cdn.discordapp.com/avatars/1519751444255870997/3e209a435a092e95bf68a2081dda9cf8.webp?size=128",
     "discordId": "1519751444255870997",
-    "discord": "strangelite_",
-    "formerTeamId": "miami-heat"
+    "discord": "strangelite_"
   },
   {
     "id": "tendeds",
@@ -701,10 +697,11 @@
   {
     "id": "mcxflxuxry",
     "name": "Austin",
-    "teamId": "minnesota-timberwolves",
+    "teamId": null,
     "headshot": "https://cdn.discordapp.com/avatars/813211286384017437/7cce7d68253dc5527a041a33c23a5fa1.webp?size=128",
     "discordId": "813211286384017437",
-    "discord": "mcxflxuxry"
+    "discord": "mcxflxuxry",
+    "formerTeamId": "minnesota-timberwolves"
   },
   {
     "id": "5howtime-nate",
@@ -725,10 +722,11 @@
   {
     "id": "kingfrombelow",
     "name": "Light Yagami",
-    "teamId": "minnesota-timberwolves",
+    "teamId": null,
     "headshot": "https://cdn.discordapp.com/avatars/440233400696045568/6a8a9f37335466142abc9f733c454fe8.webp?size=128",
     "discordId": "440233400696045568",
-    "discord": "kingfrombelow"
+    "discord": "kingfrombelow",
+    "formerTeamId": "minnesota-timberwolves"
   },
   {
     "id": "sinsxvx",
@@ -748,10 +746,11 @@
   {
     "id": "deodon",
     "name": "postfading",
-    "teamId": "minnesota-timberwolves",
+    "teamId": null,
     "headshot": "https://cdn.discordapp.com/avatars/990851902726111243/25010418a3a89ce3feabb2356b0a4f57.webp?size=128",
     "discordId": "990851902726111243",
-    "discord": ".deodon"
+    "discord": ".deodon",
+    "formerTeamId": "minnesota-timberwolves"
   },
   {
     "id": "phaze7585",
@@ -764,10 +763,11 @@
   {
     "id": "skycansell",
     "name": "sky",
-    "teamId": "minnesota-timberwolves",
+    "teamId": null,
     "headshot": "https://cdn.discordapp.com/avatars/1349838306313113665/1297c7424e3b97f563941a2ae5c14802.webp?size=128",
     "discordId": "1349838306313113665",
-    "discord": "skycansell"
+    "discord": "skycansell",
+    "formerTeamId": "minnesota-timberwolves"
   },
   {
     "id": "xoxo7nyzori42",
@@ -1014,7 +1014,7 @@
     "teamId": "portland-trail-blazers",
     "headshot": "https://cdn.discordapp.com/avatars/1321705821696167958/aac3f18be1190beee44a5b3a1154234d.webp?size=128",
     "discordId": "1321705821696167958",
-    "discord": "nationallytreasured"
+    "discord": "reparatiion"
   },
   {
     "id": "ioveisposion",
@@ -1027,10 +1027,11 @@
   {
     "id": "mari031318",
     "name": "Mari",
-    "teamId": "portland-trail-blazers",
+    "teamId": null,
     "headshot": "https://cdn.discordapp.com/avatars/1512225881572249761/26e3c32cc8fb3a425d19a9bc1828c1a8.webp?size=128",
     "discordId": "1512225881572249761",
-    "discord": "mari031318"
+    "discord": "mari031318",
+    "formerTeamId": "portland-trail-blazers"
   },
   {
     "id": "omlsync",
@@ -1374,5 +1375,21 @@
     "teamId": "boston-celtics",
     "discordId": "1428977881815715890",
     "discord": "noahandnoglahgregs"
+  },
+  {
+    "id": "guapfee",
+    "name": "guap",
+    "teamId": "memphis-grizzlies",
+    "headshot": "https://cdn.discordapp.com/avatars/1271847075281244231/b7f5c423abe649bfebad2e5dd53ab0ad.webp?size=128",
+    "discordId": "1271847075281244231",
+    "discord": "guapfee"
+  },
+  {
+    "id": "tfpr",
+    "name": "alersi",
+    "teamId": "minnesota-timberwolves",
+    "headshot": "https://cdn.discordapp.com/avatars/1358404153650450662/1a73429b8a4af6984bf18c609bff98d1.webp?size=128",
+    "discordId": "1358404153650450662",
+    "discord": "tfpr"
   }
 ]
