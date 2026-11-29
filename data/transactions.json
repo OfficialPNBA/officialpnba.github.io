@@ -1251,5 +1251,82 @@
   "discord": "frxgrances",
   "teamId": "cleveland-cavaliers",
   "at": "2026-11-27T22:35:53Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "1331766883417981101",
+  "discord": "aestasuu",
+  "teamId": "brooklyn-nets",
+  "at": "2026-11-27T22:45:26Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "1317699131489255477",
+  "discord": "frxgrances",
+  "teamId": "brooklyn-nets",
+  "at": "2026-11-27T22:45:58Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "1271847075281244231",
+  "discord": "guapfee",
+  "teamId": "memphis-grizzlies",
+  "at": "2026-11-27T23:04:44Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "1519751444255870997",
+  "discord": "strangelite_",
+  "teamId": "philadelphia-76ers",
+  "at": "2026-11-28T01:44:23Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "762872816181706773",
+  "discord": "ohshitcold",
+  "teamId": "cleveland-cavaliers",
+  "at": "2026-11-28T02:44:11Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "1426667471774941294",
+  "discord": "nmnico7",
+  "teamId": "philadelphia-76ers",
+  "at": "2026-11-28T05:03:47Z"
+ },
+ {
+  "type": "Release",
+  "discordId": "813211286384017437",
+  "discord": "mcxflxuxry",
+  "teamId": "minnesota-timberwolves",
+  "at": "2026-11-28T18:34:04Z"
+ },
+ {
+  "type": "Release",
+  "discordId": "440233400696045568",
+  "discord": "kingfrombelow",
+  "teamId": "minnesota-timberwolves",
+  "at": "2026-11-28T18:34:04Z"
+ },
+ {
+  "type": "Release",
+  "discordId": "990851902726111243",
+  "discord": ".deodon",
+  "teamId": "minnesota-timberwolves",
+  "at": "2026-11-28T18:34:04Z"
+ },
+ {
+  "type": "Release",
+  "discordId": "1349838306313113665",
+  "discord": "skycansell",
+  "teamId": "minnesota-timberwolves",
+  "at": "2026-11-28T18:34:04Z"
+ },
+ {
+  "type": "Signing",
+  "discordId": "1358404153650450662",
+  "discord": "tfpr",
+  "teamId": "minnesota-timberwolves",
+  "at": "2026-11-28T20:23:02Z"
  }
 ]
